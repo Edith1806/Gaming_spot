@@ -1,0 +1,56 @@
+body {
+    text-align: center;
+    background: linear-gradient(#5e39bb, #24c6cc, #07cc3f, #aeea23);
+	background-size: 200% 400%;
+	animation: gradient 1s ease infinite;
+	height: 100vh;
+}
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+#board {
+    width: 398px;
+    height: 400px;
+    border: 2px solid black;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    /*align-content: flex-start;*/
+}
+
+#board img {
+    flex: 1 0 20%; /* Each image takes 20% of the width of the board */
+    max-width: 79px;
+    max-height: 79px;
+    border: 0.5px solid black;
+    box-sizing: border-box; /* Include border in the element's total width and height */
+}
+
+#pieces {
+    width: 1050px;
+    height: 160px;
+    border: 2px solid black;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#pieces img {
+    width: 79px;
+    height: 79px;
+    border: 0.5px solid black;
+}
+#reference {
+    display: none;
+    margin-top: 20px;
+    width: 250px; 
+}

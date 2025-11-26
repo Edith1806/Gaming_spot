@@ -1,0 +1,29 @@
+h1 {
+    text-align: center;
+    color:rgb(54, 30, 63);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:100px;
+}
+body {
+	background: linear-gradient(#ee7752, #e73c7e, #23a6d5, #23d5ab);
+	background-size: 200% 400%;
+	animation: gradient 1s ease infinite;
+	height: 100vh;
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+ a img{
+    margin-left:200px ;
+    border-radius: 40px;
+}
